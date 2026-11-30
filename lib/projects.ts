@@ -16,6 +16,17 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "impakto", name: "Impakto", category: "Fashion",
+    summary: "Footwear made to move. Product creatives, sports-inspired photography and films for Impakto.",
+    services: ["Social content", "Product photography", "Creative direction", "Video Studio"],
+    sourceFolder: "impakto", boardCount: 7, coverBoard: 5,
+    originalFiles: ["Gravity 2.jpeg", "Impakto Slides .jpeg", "Impakto12696.jpg", "Impakto12730.jpg", "Impakto12838-1.jpg", "Impakto12866.jpg", "Impakto13518.jpg"],
+    localVideos: [
+      { src: "/work/projects/impakto/IMPAKTO%201%201%202%20CHANGE.mp4", title: "Impakto: footwear in motion", poster: "/work/projects/impakto/03.webp" },
+      { src: "/work/projects/impakto/impakto%2004.mp4", title: "Impakto: a fresh perspective", poster: "/work/projects/impakto/07.webp" },
+    ],
+  },
+  {
     slug: "b-sirkar", name: "B. Sirkar", category: "Jewellery",
     summary: "Gold, gemstones and the details of tradition. Jewellery photography, social creatives and films for B. Sirkar.",
     services: ["Social content", "Jewellery photography", "Creative direction", "Video Studio"],

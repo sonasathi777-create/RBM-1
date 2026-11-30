@@ -574,5 +574,33 @@
   "b-sirkar/9": {
     "width": 4240,
     "height": 2832
+  },
+  "impakto/1": {
+    "width": 1080,
+    "height": 1350
+  },
+  "impakto/2": {
+    "width": 1080,
+    "height": 1350
+  },
+  "impakto/3": {
+    "width": 1467,
+    "height": 2200
+  },
+  "impakto/4": {
+    "width": 1467,
+    "height": 2200
+  },
+  "impakto/5": {
+    "width": 2200,
+    "height": 1467
+  },
+  "impakto/6": {
+    "width": 2200,
+    "height": 1467
+  },
+  "impakto/7": {
+    "width": 1467,
+    "height": 2200
   }
 }

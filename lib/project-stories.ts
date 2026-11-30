@@ -9,6 +9,19 @@ export type ProjectStory = {
 };
 
 export const projectStories: Record<string, ProjectStory> = {
+  impakto: {
+    headline: "Every step. A little more impact.",
+    intro: "Impakto's collection brings footwear into a world of movement, colour and everyday style. Gravity product creatives and slides sit alongside sports-inspired fashion photography and two films, giving each pair its own moment in the frame.",
+    directionTitle: "Put movement at the centre of the story.",
+    direction: "Tennis rackets, scattered balls and athletic poses bring energy to the photographs. Saturated lighting and colourful sets give the shoes a bold stage, while focused product layouts reveal the shapes and details of the Gravity and slides collections.",
+    statement: "Made to move. Styled to stand out.",
+    accent: "#c9e86c",
+    craft: [
+      { title: "Product in focus", text: "Close framing and considered compositions give footwear silhouettes, textures and details room to stand out." },
+      { title: "Energy in every frame", text: "Sports props, expressive poses and colourful lighting connect the shoes with movement and personal style." },
+      { title: "The collection in motion", text: "Two films extend the collection beyond photography, bringing another dimension to the brand's visual story." },
+    ],
+  },
   "b-sirkar": {
     headline: "Gold in the details. Character in every frame.",
     intro: "B. Sirkar's collection brings intricate gold ornaments, gemstone accents and jewellery portraits into one visual story. Product photography sits alongside social creatives, showroom imagery and two reels, connecting the details of individual pieces with the experience around them.",
