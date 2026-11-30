@@ -9,6 +9,19 @@ export type ProjectStory = {
 };
 
 export const projectStories: Record<string, ProjectStory> = {
+  caldera: {
+    headline: "Calcutta spirit. Craft with character.",
+    intro: "Caldera brings craft beer into a world of good company, city pride and playful conversation. This collection pairs product-led artwork with illustrated characters, social moments and a brand film, giving the beer a personality beyond the bottle.",
+    directionTitle: "Give the craft a character of its own.",
+    direction: "Golden yellow, bold black type and a sunglasses-wearing bear connect the collection. Playful beer-belly stories sit alongside Caldera Blue, Calcutta landmarks and scenes of friends gathering, moving between illustration and photography while keeping the product in focus.",
+    statement: "A taste of Calcutta. A reason to gather.",
+    accent: "#f2c52d",
+    craft: [
+      { title: "A playful personality", text: "An expressive bear and tongue-in-cheek headlines give the beer stories a distinctive, light-hearted voice." },
+      { title: "Craft in the frame", text: "Bottles and signature glasses anchor the compositions, with golden yellow and blue keeping the products recognisable." },
+      { title: "Made for good company", text: "City references, sunset scenes and game-night moments connect the beer with the occasions people share." },
+    ],
+  },
   "wow-kulfi": {
     headline: "A little nostalgia. A whole lot of summer.",
     intro: "Wow Kulfi’s collection brings summer treats and familiar memories into a bright, playful world. Flavour-led artwork sits alongside illustrated family moments, street scenes and a summer campaign reel, connecting the joy of kulfi with everyday occasions.",

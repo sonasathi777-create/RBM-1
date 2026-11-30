@@ -16,6 +16,16 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "caldera", name: "Caldera", category: "Food & drink",
+    summary: "Craft beer with a Calcutta spirit. Playful illustrations, product stories and social creatives for Caldera.",
+    services: ["Social content", "Creative direction", "Campaigns", "Video Studio"],
+    sourceFolder: "caldera", boardCount: 10, coverBoard: 1,
+    originalFiles: ["WhatsApp Image 2026-11-30 at 12.39.15 PM.jpeg","WhatsApp Image 2026-11-30 at 12.37.36 PM.jpeg","WhatsApp Image 2026-11-30 at 12.37.36 PM (1).jpeg","WhatsApp Image 2026-11-30 at 12.37.36 PM (2).jpeg","WhatsApp Image 2026-11-30 at 12.37.36 PM (3).jpeg","WhatsApp Image 2026-11-30 at 12.37.36 PM (4).jpeg","WhatsApp Image 2026-11-30 at 12.37.44 PM.jpeg","WhatsApp Image 2026-11-30 at 12.38.12 PM (1).jpeg","WhatsApp Image 2026-11-30 at 12.38.12 PM (2).jpeg","WhatsApp Image 2026-11-30 at 12.38.12 PM.jpeg"],
+    localVideos: [
+      { src: "/work/projects/caldera/WhatsApp%20Video%202026-11-30%20at%2012.38.22%20PM.mp4", title: "Caldera: brand film", poster: "/work/projects/caldera/01.webp" },
+    ],
+  },
+  {
     slug: "wow-kulfi", name: "Wow Kulfi", category: "Food & drink",
     summary: "Summer flavours, familiar memories and a playful pink world. Social creatives and a summer campaign reel for Wow Kulfi.",
     services: ["Social content", "Creative direction", "Seasonal campaigns", "Video Studio"],

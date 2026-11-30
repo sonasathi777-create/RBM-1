@@ -3,14 +3,13 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { FiArrowLeft, FiArrowRight, FiArrowUpRight, FiMaximize2, FiX } from "react-icons/fi";
-import { projectBoards, type Project } from "@/lib/projects";
+import type { projectBoards, Project } from "@/lib/projects";
 import { useSiteControls } from "./site-shell";
 import { Button } from "./ui";
 import videoData from "@/lib/project-videos.json";
 import { AutoplayVideo } from "./autoplay-video";
 
-export function ProjectGallery({ project, startAt = 1, excludeVideoId, includeOpeningBoard = false }: { project: Project; startAt?: number; excludeVideoId?: string; includeOpeningBoard?: boolean }) {
-  const boards = projectBoards(project);
+export function ProjectGallery({ project, boards, startAt = 1, excludeVideoId, includeOpeningBoard = false }: { project: Project; boards: ReturnType<typeof projectBoards>; startAt?: number; excludeVideoId?: string; includeOpeningBoard?: boolean }) {
   const videos = (videoData as Record<string, { id: string; title: string; aspectRatio: string }[]>)[project.slug] ?? [];
   const [active, setActive] = useState<number | null>(null);
   const dialogRef = useRef<HTMLDialogElement>(null);

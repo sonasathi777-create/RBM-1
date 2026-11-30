@@ -10,7 +10,7 @@ const services = [
   { title: "Video Editing", id: "video-editing", image: "/services/video-editing.jpg", description: "Give every frame a reason to be there.", points: ["Reels & short-form content", "Brand films & ad edits", "Colour grading & sound design", "Motion graphics & animation"] },
   { title: "Graphic Design", id: "graphic-design", image: "/services/graphic-design.jpg", description: "A visual language your audience remembers.", points: ["Social media creatives", "Campaign & ad graphics", "Packaging & print design", "Digital illustrations"] },
   { title: "Performance Marketing", id: "performance-marketing", image: "/services/performance-marketing.jpg", description: "Put your creative in front of the right people.", points: ["Meta & Google Ads", "Audience research & targeting", "Creative testing", "Campaign optimisation"] },
-  { title: "Influencer Marketing", id: "influencer-marketing", image: "/services/influencer-marketing.jpg", description: "Build connections through voices people trust.", points: ["Creator discovery", "Campaign planning", "Content collaborations", "Campaign tracking & reporting"] },
+  { title: "Influencer Marketing", id: "influencer-marketing", image: "/services/influencer-creator.webp", description: "Build connections through voices people trust.", points: ["Creator discovery", "Campaign planning", "Content collaborations", "Campaign tracking & reporting"] },
 ];
 
 export function ServicesStack() {

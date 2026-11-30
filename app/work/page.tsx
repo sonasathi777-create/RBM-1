@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import { WorkArchive } from "@/components/work-archive";
 import { Contact } from "@/components/studio-sections";
 import { PointerEyes } from "@/components/pointer-eyes";
+import { projects } from "@/lib/projects";
+import { videoProjects } from "@/lib/video-projects";
 
 export const metadata: Metadata = {
   title: "Our Work | Recycle Bin Media",
@@ -21,7 +23,7 @@ export default function WorkPage() {
         </span>
       </h1>
     </section>
-    <WorkArchive />
+    <WorkArchive projects={projects} videoProjects={videoProjects} />
     <BrochurePartnerships />
     <Contact />
   </main>;

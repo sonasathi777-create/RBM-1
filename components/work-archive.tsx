@@ -2,10 +2,10 @@
 
 import { useState } from "react";
 import { FiSearch } from "react-icons/fi";
-import { projects } from "@/lib/projects";
+import type { Project } from "@/lib/projects";
 import { ProjectCard } from "./project-card";
 import { Button } from "./ui";
-import { videoProjects, type VideoProject } from "@/lib/video-projects";
+import type { VideoProject } from "@/lib/video-projects";
 import { VideoProjectCard, VideoProjectDialog } from "./video-project";
 
 const filters = [
@@ -17,7 +17,7 @@ const filters = [
   { label: "Video Studio", match: /video studio/i },
 ];
 
-export function WorkArchive() {
+export function WorkArchive({ projects, videoProjects }: { projects: Project[]; videoProjects: VideoProject[] }) {
   const [category, setCategory] = useState("All");
   const [query, setQuery] = useState("");
   const [activeVideo, setActiveVideo] = useState<VideoProject | null>(null);

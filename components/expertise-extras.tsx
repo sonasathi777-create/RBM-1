@@ -131,7 +131,7 @@ export function ExpertiseTools() {
         event.currentTarget.dataset.dragging = "false";
         if (event.currentTarget.hasPointerCapture(event.pointerId)) event.currentTarget.releasePointerCapture(event.pointerId);
       }}>
-      <div className="tools-marquee-track">{[0, 1, 2].map(copy => <ul key={copy} aria-hidden={copy !== 1 || undefined} className="tools-marquee-group">{tools.map(({ name, category, logo }) => <li key={name} className="flex w-[180px] shrink-0 flex-col items-center justify-center rounded-2xl border border-line bg-white/[.025] px-3 py-6 md:w-[200px]"><div className="mb-4 flex size-16 items-center justify-center rounded-xl bg-white p-2.5"><Image src={logo} alt="" width={48} height={48} draggable={false} className="size-12 object-contain" /></div><span className="text-center text-sm font-medium">{name}</span><span className="mt-2 text-[10px] text-muted">{category}</span></li>)}</ul>)}</div>
+      <div className="tools-marquee-track">{[0, 1, 2].map(copy => <ul key={copy} aria-hidden={copy !== 1 || undefined} className="tools-marquee-group">{tools.map(({ name, category, logo }) => <li key={name} className="flex w-[180px] shrink-0 flex-col items-center justify-center rounded-2xl border border-line bg-white/[.025] px-3 py-6 md:w-[200px]"><div className="mb-4 flex size-16 items-center justify-center rounded-xl bg-white p-2.5"><Image src={logo} alt="" width={48} height={48} draggable={false} className="h-auto w-12 shrink-0 object-contain" /></div><span className="text-center text-sm font-medium">{name}</span><span className="mt-2 text-[10px] text-muted">{category}</span></li>)}</ul>)}</div>
     </div>
   </section>;
 }

@@ -498,5 +498,45 @@
   "wow-kulfi/11": {
     "width": 2200,
     "height": 1556
+  },
+  "caldera/1": {
+    "width": 1600,
+    "height": 666
+  },
+  "caldera/2": {
+    "width": 1080,
+    "height": 1350
+  },
+  "caldera/3": {
+    "width": 1080,
+    "height": 1350
+  },
+  "caldera/4": {
+    "width": 1080,
+    "height": 1350
+  },
+  "caldera/5": {
+    "width": 1080,
+    "height": 1350
+  },
+  "caldera/6": {
+    "width": 1080,
+    "height": 1350
+  },
+  "caldera/7": {
+    "width": 1080,
+    "height": 1350
+  },
+  "caldera/8": {
+    "width": 1080,
+    "height": 1350
+  },
+  "caldera/9": {
+    "width": 1080,
+    "height": 1350
+  },
+  "caldera/10": {
+    "width": 1080,
+    "height": 1350
   }
 }
