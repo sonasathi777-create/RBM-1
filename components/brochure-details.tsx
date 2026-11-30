@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { projects, projectImage } from "@/lib/projects";
 import { Arrow, SectionLabel, sectionStyles } from "./ui";
 
 const capabilities = [
@@ -20,14 +21,17 @@ export function BrochureCapabilities() {
   </section>;
 }
 
-const partnerships = [
-  { brand: "A N John Salons & Academy", sector: "FASHION & LIFESTYLE", text: "Social media management, graphics and content creation brought together in a complete media partnership.", image: "/work/projects/anjohn/01.webp", href: "/work/anjohn", tags: ["Social content", "Creative direction"] },
-  { brand: "Infinity Jewels", sector: "JEWELLERY", text: "PR, shoots and motion graphics supporting the brand's presence and ongoing audience engagement.", image: null, href: null, tags: ["Public relations", "Shoots", "Motion graphics"] },
-  { brand: "WOW! Momo Foods", sector: "FOOD & BEVERAGE", text: "Media and influencer campaigns across WOW! Momo Instant, WOW! Kulfi, WOW! China and Coco Charge.", image: "/work/projects/wow-kulfi/01.webp", href: "/work/wow-kulfi", tags: ["Media campaigns", "Influencer marketing"] },
-  { brand: "Ambuja Neotia", sector: "HOSPITALITY & RETAIL", text: "Campaigns for Afraa, Conclave Club, Loafers Cafe, Sonar Tori and The Orient, alongside project work for malls.", image: null, href: null, tags: ["Hospitality campaigns", "Retail creatives"] },
-  { brand: "Turtle", sector: "FASHION & E-COMMERCE", text: "Product shoots, graphics, social content and reels supporting the clothing brand's e-commerce presence.", image: "/work/projects/turtle/01.webp", href: "/work/turtle", tags: ["Product shoots", "Social content", "Reels"] },
-  { brand: "Times Music Bangla", sector: "FILMS & MUSIC", text: "Influencer campaigns for songs from Sentimentaal and Bohurupi, connecting film music with creator communities.", image: null, href: null, tags: ["Influencer marketing", "Music campaigns"] },
-];
+const partnerships = ["impakto", "b-sirkar", "caldera", "wow-kulfi", "amber", "hideaway"].map(slug => {
+  const project = projects.find(project => project.slug === slug)!;
+  return {
+    brand: project.name,
+    sector: project.category.toUpperCase(),
+    text: project.summary,
+    image: projectImage(project),
+    href: `/work/${project.slug}`,
+    tags: project.services,
+  };
+});
 
 export function BrochurePartnerships() {
   return <section aria-labelledby="brand-partnerships" className={`${sectionStyles} border-t border-line`}>
@@ -41,7 +45,7 @@ export function BrochurePartnerships() {
         <span className="absolute top-4 left-4 rounded-full border border-white/15 bg-black/80 px-3 py-1.5 font-mono text-[10px] text-white">{String(index + 1).padStart(2, "0")}</span>
       </div>
       <div className="flex flex-1 flex-col p-6 md:p-7"><p className="text-[9px] tracking-[.16em] text-brand">{sector}</p><h3 className="mt-3 text-2xl leading-tight font-semibold tracking-tight">{brand}</h3><p className="mt-4 text-sm leading-7 text-muted">{text}</p><ul aria-label="Partnership services" className="mt-5 mb-7 flex flex-wrap gap-2">{tags.map(tag => <li key={tag} className="rounded-full border border-line px-3 py-1.5 text-[10px] text-foreground/75">{tag}</li>)}</ul>
-        {href ? <Link href={href} className="mt-auto flex min-h-11 items-center justify-between gap-4 border-t border-line pt-4 text-xs text-brand transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">{brand === "WOW! Momo Foods" ? "Explore Wow Kulfi" : "Explore the brand story"}<Arrow className="text-xl" /></Link> : <p className="mt-auto border-t border-line pt-4 font-mono text-[9px] tracking-[.12em] text-muted">RECYCLE BIN MEDIA / BRAND PARTNERSHIP</p>}
+        {href ? <Link href={href} className="mt-auto flex min-h-11 items-center justify-between gap-4 border-t border-line pt-4 text-xs text-brand transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">Explore the brand story<Arrow className="text-xl" /></Link> : <p className="mt-auto border-t border-line pt-4 font-mono text-[9px] tracking-[.12em] text-muted">RECYCLE BIN MEDIA / BRAND PARTNERSHIP</p>}
       </div>
     </article>)}</div>
     <div className="mt-8 grid gap-8 rounded-2xl border border-brand/20 bg-brand/[.035] p-6 md:mt-10 md:grid-cols-[1fr_1.4fr] md:p-8"><div><SectionLabel>MORE CONNECTIONS. MORE POSSIBILITIES.</SectionLabel><h3 className="mt-4 text-2xl font-semibold tracking-tight">Good company.<br /><span className="text-brand">Across industries.</span></h3><Link href="/contact" className="mt-5 inline-flex min-h-11 items-center gap-6 text-sm text-brand hover:underline focus-visible:outline-2 focus-visible:outline-brand">Let&apos;s work together <Arrow /></Link></div><div><p className="text-sm leading-7 text-muted">Our influencer work also includes store launches for Louis Philippe, beauty campaigns for NIVEA and L&apos;Oreal, and collaborations for Eveready and Style Baazar.</p><p className="mt-4 text-sm leading-7 text-muted">Our PR portfolio spans food, fashion, lifestyle, films and music, with coverage in t2, Indulge and UpperCrust.</p></div></div>
