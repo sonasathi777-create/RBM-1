@@ -538,5 +538,41 @@
   "caldera/10": {
     "width": 1080,
     "height": 1350
+  },
+  "b-sirkar/1": {
+    "width": 640,
+    "height": 335
+  },
+  "b-sirkar/2": {
+    "width": 1080,
+    "height": 877
+  },
+  "b-sirkar/3": {
+    "width": 640,
+    "height": 800
+  },
+  "b-sirkar/4": {
+    "width": 1080,
+    "height": 1350
+  },
+  "b-sirkar/5": {
+    "width": 1080,
+    "height": 1350
+  },
+  "b-sirkar/6": {
+    "width": 1080,
+    "height": 1350
+  },
+  "b-sirkar/7": {
+    "width": 1080,
+    "height": 1350
+  },
+  "b-sirkar/8": {
+    "width": 4240,
+    "height": 2832
+  },
+  "b-sirkar/9": {
+    "width": 4240,
+    "height": 2832
   }
 }

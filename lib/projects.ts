@@ -3,7 +3,7 @@ import imageDimensions from "./project-image-dimensions.json";
 export type Project = {
   slug: string;
   name: string;
-  category: "Food & drink" | "Fashion" | "Pet care" | "Hospitality";
+  category: "Food & drink" | "Fashion" | "Pet care" | "Hospitality" | "Jewellery";
   summary: string;
   services: string[];
   sourceFolder: string;
@@ -15,6 +15,17 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    slug: "b-sirkar", name: "B. Sirkar", category: "Jewellery",
+    summary: "Gold, gemstones and the details of tradition. Jewellery photography, social creatives and films for B. Sirkar.",
+    services: ["Social content", "Jewellery photography", "Creative direction", "Video Studio"],
+    sourceFolder: "bsirkar", boardCount: 9, coverBoard: 1,
+    originalFiles: ["bsirkar1.jpg","bsirkar2.jpg","bsirkar3.jpg","bsirkar4.jpg","bsirkar5.jpg","bsirkar6.jpg","bsirkar7.jpg","RBM08546.jpg","RBM08613.jpg"],
+    localVideos: [
+      { src: "/work/projects/bsirkar/B%20Sirkar%20Reel%2004.mp4", title: "B. Sirkar: jewellery in motion", poster: "/work/projects/bsirkar/07.webp" },
+      { src: "/work/projects/bsirkar/B%20Sirkar%20Reel%2005.mp4", title: "B. Sirkar: a closer look at the craft", poster: "/work/projects/bsirkar/06.webp" },
+    ],
+  },
   {
     slug: "caldera", name: "Caldera", category: "Food & drink",
     summary: "Craft beer with a Calcutta spirit. Playful illustrations, product stories and social creatives for Caldera.",
@@ -100,7 +111,7 @@ export const projects: Project[] = [
 ];
 
 export function projectImage(project: Project, board = project.coverBoard) {
-  return `/work/projects/${project.slug}/${String(board).padStart(2, "0")}.webp`;
+  return `/work/projects/${project.sourceFolder === "bsirkar" ? "bsirkar" : project.slug}/${String(board).padStart(2, "0")}.webp`;
 }
 
 export function projectImageDimensions(project: Project, board = project.coverBoard) {
@@ -110,7 +121,7 @@ export function projectImageDimensions(project: Project, board = project.coverBo
 }
 
 export function originalProjectImage(project: Project, board: number) {
-  if (project.originalFiles) return `/work/projects/${project.slug}/${encodeURIComponent(project.originalFiles[board - 1])}`;
+  if (project.originalFiles) return `/work/projects/${project.sourceFolder === "bsirkar" ? "bsirkar" : project.slug}/${encodeURIComponent(project.originalFiles[board - 1])}`;
   return `/RBM%20brand%20book/${encodeURIComponent(project.sourceFolder)}/Artboard%20${board}.jpg`;
 }
 

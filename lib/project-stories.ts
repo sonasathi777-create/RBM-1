@@ -9,6 +9,19 @@ export type ProjectStory = {
 };
 
 export const projectStories: Record<string, ProjectStory> = {
+  "b-sirkar": {
+    headline: "Gold in the details. Character in every frame.",
+    intro: "B. Sirkar's collection brings intricate gold ornaments, gemstone accents and jewellery portraits into one visual story. Product photography sits alongside social creatives, showroom imagery and two reels, connecting the details of individual pieces with the experience around them.",
+    directionTitle: "Let every detail catch the light.",
+    direction: "Warm gold, rich red fabric and deep neutral backgrounds give the jewellery space to stand out. Close framing reveals ornamental detail, while portrait imagery and showroom photographs connect individual pieces with the wider world of the brand.",
+    statement: "A closer look. A lasting impression.",
+    accent: "#d8ba83",
+    craft: [
+      { title: "The piece in focus", text: "Close-up photography brings goldwork, gemstones and the fine details of each ornament into the foreground." },
+      { title: "A consistent visual story", text: "Warm tones, rich backdrops and considered layouts connect jewellery portraits with product-led social creatives." },
+      { title: "The collection in motion", text: "Two reels and showroom imagery extend the collection beyond still artwork, adding movement and a sense of place." },
+    ],
+  },
   caldera: {
     headline: "Calcutta spirit. Craft with character.",
     intro: "Caldera brings craft beer into a world of good company, city pride and playful conversation. This collection pairs product-led artwork with illustrated characters, social moments and a brand film, giving the beer a personality beyond the bottle.",
