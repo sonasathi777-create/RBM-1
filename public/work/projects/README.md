@@ -24,4 +24,12 @@ For each new brand, add its metadata in `lib/projects.ts` and its headline, intr
 
 Amber includes all 14 pages of the supplied AMBER.pdf as numbered WebP frames in `amber/`.
 
+Zaranj includes all nine pages of `ZARANJ_showcase.pdf` as complete, uncropped numbered WebP frames in `zaranj/`.
+
+Wow! Noodles includes all 17 pages of `wow noodles pdf.pdf` as complete, uncropped numbered WebP frames in `wow-noodles/`.
+
+Wow! Momo includes all 22 pages of `wow momo pdf.pdf` as complete, uncropped numbered WebP frames in `wow-momo/`.
+
+Wow Ecom includes all 13 pages of `wow ecom pdf.pdf` as complete, uncropped numbered WebP frames in `wow-ecom/`.
+
 Wow Kulfi includes all 11 pages of `kulfi_showcase.pdf` as numbered WebP frames in `wow-kulfi/`, with the supplied summer campaign reel. The reel uses the shared gallery’s muted autoplay, looping and playback controls.

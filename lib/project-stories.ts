@@ -9,6 +9,58 @@ export type ProjectStory = {
 };
 
 export const projectStories: Record<string, ProjectStory> = {
+  "wow-ecom": {
+    headline: "Big flavour. Ready for the digital shelf.",
+    intro: "Wow Ecom brings together ecommerce artwork across the Wow! portfolio, from packaged momos and noodles to coconut products and Coco Charge. Product compositions, range features and promotional banners sit alongside hamper communication and tote bag mockups.",
+    directionTitle: "Give every product a clear place to shine.",
+    direction: "Signature yellow connects the collection, while green, red and flavour-specific backdrops distinguish the products. Prominent packs, ingredient details and bold typography carry the story across product panels, wide banners and vertical creatives.",
+    statement: "Every pack. Every flavour. A little more wow.",
+    accent: "#f9db24",
+    craft: [
+      { title: "The range at a glance", text: "Consistent pack placement and colourful backgrounds connect the products while giving each flavour its own identity." },
+      { title: "Details that inform", text: "Ingredient imagery, serving suggestions and product features help tell the story around each pack." },
+      { title: "Across the digital shelf", text: "Wide promotional banners, product panels and vertical layouts adapt the visual language to different ecommerce formats." },
+    ],
+  },
+  "wow-momo": {
+    headline: "A little craving. A whole lot of wow.",
+    intro: "Wow! Momo Instant brings its packaged momos into a colourful world of snack breaks, festive moments and everyday cravings. This collection pairs product features with illustrated city scenes, playful cultural references and social campaigns across the range.",
+    directionTitle: "Make every pack part of the moment.",
+    direction: "Signature yellow, bold red and expressive headlines give the collection a shared visual language. Close views of momos and prominent packs sit alongside illustrated festivities, gaming moments and cosy meals at home, keeping the product at the heart of each story.",
+    statement: "Big flavour. Everyday moments. Instant wow.",
+    accent: "#f9db24",
+    craft: [
+      { title: "The range in focus", text: "Distinctive packs, plated momos and flavour-led layouts give each variety a clear place in the collection." },
+      { title: "Culture in the creative", text: "Pujo illustrations, festive greetings and playful cultural references connect product stories with shared occasions." },
+      { title: "Everyday appetite", text: "Work breaks, gaming sessions and meals at home bring familiar situations into the brand's social storytelling." },
+    ],
+  },
+  "wow-noodles": {
+    headline: "Big flavour. Whenever cravings call.",
+    intro: "Wow! Noodles turns instant noodle cups into stories of late nights, busy workdays and journeys. This collection brings together product launches, flavour features and playful social creatives, with every cup at the centre of the frame.",
+    directionTitle: "Give every craving a colourful story.",
+    direction: "Bright yellow, punchy red and bold headlines connect the collection. Product compositions sit alongside illustrated scenes, travel moments and familiar everyday settings, giving each flavour a distinct personality within a shared visual world.",
+    statement: "One cup. A world of cravings.",
+    accent: "#f9db24",
+    craft: [
+      { title: "Flavour in the spotlight", text: "Prominent packs, noodle close-ups and expressive colour give the different flavours their own place in the collection." },
+      { title: "Everyday stories", text: "Late-night work, cosy evenings and travel scenes connect the cups with familiar moments of hunger." },
+      { title: "A playful launch", text: "Product reveals, illustrated characters and energetic headlines bring variety to the brand's social campaigns." },
+    ],
+  },
+  zaranj: {
+    headline: "Flavour, framed with warmth.",
+    intro: "Zaranj's showcase brings food, cocktails and the dining experience into one warm visual story. Dish features and culinary storytelling sit alongside portraits of service, table settings and copper-toned interiors.",
+    directionTitle: "Bring the whole table into the story.",
+    direction: "Ochre, cream and deep green connect editorial food stories with atmospheric photography. Copper vessels, close views of preparation and moments from the dining room give the collection a sense of craft and hospitality.",
+    statement: "From the kitchen to the table. A story to savour.",
+    accent: "#cc9a4e",
+    craft: [
+      { title: "Food with a story", text: "Dish photography and editorial layouts connect individual plates with the culinary stories behind them." },
+      { title: "Warmth in the details", text: "Copper vessels, rich food textures and warm light create a consistent visual thread across the collection." },
+      { title: "Hospitality in focus", text: "Service portraits, dining moments and interior details bring the people and atmosphere into the brand's story." },
+    ],
+  },
   impakto: {
     headline: "Every step. A little more impact.",
     intro: "Impakto's collection brings footwear into a world of movement, colour and everyday style. Gravity product creatives and slides sit alongside sports-inspired fashion photography and two films, giving each pair its own moment in the frame.",

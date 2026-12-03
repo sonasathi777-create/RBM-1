@@ -16,6 +16,34 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "wow-ecom", name: "Wow Ecom", category: "Food & drink",
+    summary: "Product stories for the digital shelf. Ecommerce creatives, range features and promotional banners across the Wow! portfolio.",
+    services: ["Ecommerce creatives", "Creative direction", "Campaigns"],
+    sourceFolder: "wow-ecom", boardCount: 13, coverBoard: 1,
+    originalFiles: Array.from({ length: 13 }, (_, index) => `${String(index + 1).padStart(2, "0")}.webp`),
+  },
+  {
+    slug: "wow-momo", name: "Wow! Momo", category: "Food & drink",
+    summary: "Instant cravings, bold flavours and festive stories. Product creatives and social campaigns for Wow! Momo Instant.",
+    services: ["Social content", "Creative direction", "Campaigns"],
+    sourceFolder: "wow-momo", boardCount: 22, coverBoard: 1,
+    originalFiles: Array.from({ length: 22 }, (_, index) => `${String(index + 1).padStart(2, "0")}.webp`),
+  },
+  {
+    slug: "wow-noodles", name: "Wow! Noodles", category: "Food & drink",
+    summary: "Big flavours and everyday cravings. Product creatives, launch stories and playful social campaigns for Wow! Noodles.",
+    services: ["Social content", "Creative direction", "Campaigns"],
+    sourceFolder: "wow-noodles", boardCount: 17, coverBoard: 1,
+    originalFiles: Array.from({ length: 17 }, (_, index) => `${String(index + 1).padStart(2, "0")}.webp`),
+  },
+  {
+    slug: "zaranj", name: "Zaranj", category: "Food & drink",
+    summary: "Culinary stories, cocktails and warm hospitality. Food photography, dining moments and social creatives for Zaranj.",
+    services: ["Social content", "Food photography", "Creative direction"],
+    sourceFolder: "zaranj", boardCount: 9, coverBoard: 1,
+    originalFiles: Array.from({ length: 9 }, (_, index) => `${String(index + 1).padStart(2, "0")}.webp`),
+  },
+  {
     slug: "impakto", name: "Impakto", category: "Fashion",
     summary: "Footwear made to move. Product creatives, sports-inspired photography and films for Impakto.",
     services: ["Social content", "Product photography", "Creative direction", "Video Studio"],
