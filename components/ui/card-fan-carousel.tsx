@@ -20,15 +20,20 @@ export default function CardFanCarousel({ projects }: { projects: Project[] }) {
     const layout = () => {
       const width = container.clientWidth;
       cards.forEach((card, index) => {
-        let distance = (index - center + projects.length) % projects.length;
-        if (distance > (projects.length - 1) / 2) distance -= projects.length;
+        const visibleCount = Math.min(10, projects.length);
+        const before = Math.floor((visibleCount - 1) / 2);
+        const slot = (index - center + before + projects.length) % projects.length;
+        const visible = slot < visibleCount;
+        const position = Math.max(-5.5, Math.min(5.5, slot - (visibleCount - 1) / 2));
         const active = hovered === index;
         gsap.to(card, {
-          x: distance * width * (width < 640 ? 0.12 : 0.115),
-          y: Math.abs(distance) ** 2 * (width < 640 ? 9 : 15) - (active ? 24 : 0),
-          rotation: distance * 7,
-          scale: (1 - Math.abs(distance) * 0.075) * (active ? 1.045 : 1),
-          zIndex: active ? 20 : 10 - Math.abs(distance),
+          x: position * width * (width < 640 ? 0.067 : 0.075),
+          y: Math.abs(position) ** 2 * (width < 640 ? 3 : 5) - (active ? 24 : 0),
+          rotation: position * 4,
+          scale: (1 - Math.abs(position) * 0.035) * (active ? 1.045 : 1),
+          autoAlpha: visible ? 1 : 0,
+          pointerEvents: visible ? "auto" : "none",
+          zIndex: active ? 30 : 20 - Math.round(Math.abs(position) * 2),
           duration: media.matches ? 0 : 0.55,
           ease: "power3.out",
           overwrite: true,
@@ -61,10 +66,10 @@ export default function CardFanCarousel({ projects }: { projects: Project[] }) {
         onMouseEnter={() => setHovered(index)}
         onFocus={() => { setCenter(index); setHovered(index); }}
         onBlur={() => setHovered(null)}
-        className="group absolute top-10 block w-[64%] max-w-[380px] origin-bottom rounded-xl border-4 border-line bg-[#141414] shadow-[0_16px_45px_#0009] transition-colors hover:border-brand focus-visible:border-brand focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand min-[751px]:top-14 min-[751px]:w-[34%]"
+        className="group absolute top-10 block w-[40%] max-w-[300px] origin-bottom rounded-xl border-4 border-line bg-[#141414] shadow-[0_16px_45px_#0009] transition-colors hover:border-brand focus-visible:border-brand focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand min-[751px]:top-14 min-[751px]:w-[26%]"
       >
         <div className="relative aspect-[3508/2480] overflow-hidden rounded-t-lg">
-          <Image src={project.slug === "wow-china" ? "/work/projects/wow-china/WOW_China-logo.jpg" : projectImage(project)} alt={project.slug === "wow-china" ? "Wow China logo" : `${project.name} selected creative work`} fill sizes="(max-width: 750px) 64vw, 380px" className="object-contain" />
+          <Image src={project.slug === "wow-china" ? "/work/projects/wow-china/WOW_China-logo.jpg" : projectImage(project)} alt={project.slug === "wow-china" ? "Wow China logo" : `${project.name} selected creative work`} fill sizes="(max-width: 750px) 40vw, 300px" className="object-contain" />
           <span className="absolute left-3 top-3 rounded-full bg-black/80 px-2.5 py-1 font-mono text-[9px] text-foreground">{String(index + 1).padStart(2, "0")}</span>
         </div>
         <div className="flex min-h-20 items-center justify-between gap-3 px-4 py-4 min-[751px]:min-h-24 min-[751px]:px-5">
@@ -73,9 +78,9 @@ export default function CardFanCarousel({ projects }: { projects: Project[] }) {
         </div>
       </Link>)}
     </div>
-    <div className="relative z-30 flex items-center justify-center gap-5">
+    <div className="relative z-30 mx-auto flex w-full max-w-[340px] items-center justify-between gap-3">
       <button type="button" aria-label="Previous project" onClick={() => cycle(-1)} className="grid size-11 shrink-0 cursor-pointer place-items-center rounded-full border border-brand text-brand transition-colors hover:bg-brand hover:text-black focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"><FiArrowLeft /></button>
-      <p aria-live="polite" aria-atomic="true" className="min-w-0 text-center text-xs text-foreground"><span className="block font-semibold">{projects[center].name}</span><span className="mt-1 block font-mono text-[10px] text-muted">{center + 1} / {projects.length}</span></p>
+      <p aria-live="polite" aria-atomic="true" className="min-w-0 flex-1 text-center text-xs text-foreground"><span className="flex min-h-8 items-center justify-center text-balance font-semibold">{projects[center].name}</span><span className="mt-1 block font-mono text-[10px] text-muted">{center + 1} / {projects.length}</span></p>
       <button type="button" aria-label="Next project" onClick={() => cycle(1)} className="grid size-11 shrink-0 cursor-pointer place-items-center rounded-full border border-brand text-brand transition-colors hover:bg-brand hover:text-black focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"><FiArrowRight /></button>
     </div>
   </div>;

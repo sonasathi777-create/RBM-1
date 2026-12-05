@@ -14,9 +14,10 @@ const selectedProjectSlugs = [
   "wow-kulfi",
   "turtle",
 ];
-const selectedProjects = selectedProjectSlugs.flatMap(slug =>
-  projects.filter(project => project.slug === slug)
-);
+const selectedProjects = [
+  ...selectedProjectSlugs.flatMap(slug => projects.filter(project => project.slug === slug)),
+  ...projects.filter(project => !selectedProjectSlugs.includes(project.slug)),
+];
 
 export function Portfolio() {
   return <section id="work" aria-labelledby="selected-work-heading" className={sectionStyles}>
