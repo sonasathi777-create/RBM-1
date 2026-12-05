@@ -5,8 +5,8 @@ import InversionCircleScrollAnimation from "./ui/inversion-circle-scroll-animati
 import { FitWordmark } from "./ui/fit-wordmark";
 import { KineticText } from "./ui/kinetic-text";
 
-const loveOfThunder = localFont({
-  src: "../public/fonts/A Love of Thunder.ttf",
+const scratchX = localFont({
+  src: "../public/fonts/Scratch X.ttf",
   weight: "400",
   display: "swap",
 });
@@ -22,7 +22,7 @@ export function Hero() {
         <Link href="/work" className="hero-cta">Explore our work <FiArrowUpRight aria-hidden="true" size={20} /></Link>
       </div>
       <div>
-        <FitWordmark fill={.80}><div className={`${loveOfThunder.className} -ml-[.008em] whitespace-nowrap text-[13vw] leading-[1.1] font-normal tracking-[-.025em] text-brand min-[751px]:text-[clamp(80px,13.35vw,220px)]`}><KineticText text="RECYCLE BIN MEDIA" /></div></FitWordmark>
+        <FitWordmark fill={.80}><div className={`${scratchX.className} -ml-[.008em] whitespace-nowrap text-[13vw] leading-[1.1] font-normal tracking-[-.025em] text-brand min-[751px]:text-[clamp(80px,13.35vw,220px)]`}><KineticText text="RECYCLE BIN MEDIA" style={{ "--text-stroke-width": ".006em", WebkitTextStrokeColor: "currentColor" }} className="scratch-softened" /></div></FitWordmark>
         <div className="hero-bottom"><a href="#reel" className="flex items-center gap-3">SCROLL TO EXPLORE <FiArrowDown aria-hidden="true" size={18} /></a></div>
       </div>
     </div>

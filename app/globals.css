@@ -88,6 +88,7 @@
   -webkit-text-stroke-width: var(--text-stroke-width);
   transition: font-weight .4s, -webkit-text-stroke-color .4s, -webkit-text-stroke-width .4s, padding .4s;
 }
+.scratch-softened .kinetic-letter { -webkit-text-stroke-color: currentColor; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .kinetic-letter:hover { padding-inline: var(--hover-padding); font-weight: 900; -webkit-text-stroke-color: currentColor; -webkit-text-stroke-width: calc(var(--text-stroke-width) * 2); }
   .kinetic-letter:has(+ .kinetic-letter:hover), .kinetic-letter:hover + .kinetic-letter { padding-inline: var(--hover-padding); font-weight: 600; }
@@ -239,6 +240,18 @@
     box-shadow: 0 0 25px #fac90345;
   }
   .star-button:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 5px; }
+  .star-button-on-yellow {
+    border-color: #181818;
+    background: #181818;
+    color: var(--color-brand);
+  }
+  .star-button-on-yellow:is(:hover, :focus-visible) {
+    background: transparent;
+    color: #181818;
+    box-shadow: 0 0 25px #18181820;
+  }
+  .star-button-on-yellow:focus-visible { outline-color: #181818; }
+  .star-button-on-yellow .star-button-spark { color: #181818; }
   .star-button:active { transform: scale(.97); }
   .star-button:disabled { cursor: not-allowed; opacity: .5; transform: none; }
   .star-button:disabled:hover { background: var(--color-brand); color: #181818; box-shadow: none; }

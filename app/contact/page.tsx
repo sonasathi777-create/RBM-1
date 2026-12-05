@@ -1,6 +1,8 @@
 import { BrochureDownload } from "@/components/brochure-download";
+import GlyphPortal from "@/components/ui/glyph-portal";
 import type { Metadata } from "next";
 import { Allura } from "next/font/google";
+import localFont from "next/font/local";
 import { Suspense } from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -11,6 +13,7 @@ import { brochureEmail, brochureWebsite, brochurePhones, contactEmail } from "@/
 import { Arrow, SectionLabel } from "@/components/ui";
 
 const signature = Allura({ subsets: ["latin"], weight: "400", display: "swap" });
+const scratchX = localFont({ src: "../../public/fonts/Scratch X.ttf", weight: "400", display: "swap" });
 
 export const metadata: Metadata = {
   title: "Contact | Recycle Bin Media",
@@ -29,7 +32,25 @@ async function ContactContent({ searchParams }: ContactPageProps) {
   const subject = service ? `Let's talk: ${service}` : "Let's talk about a project";
   return <main id="top">
    
-    <section className="px-[5%] pt-16 pb-16 text-center md:pt-24 md:pb-24"><p className="text-[10px] tracking-[.25em] text-brand">GOOD WORK STARTS WITH A CONVERSATION.</p><h1 className="mt-5 text-[clamp(58px,8vw,118px)] leading-none font-bold tracking-[-.06em]">Contact<span className="text-brand">.</span></h1><p className="mx-auto mt-6 max-w-lg text-sm leading-7 text-muted md:text-lg">A new idea. A fresh brief. Your next big move.<br />We&apos;d love to hear about it.</p><BrochureDownload className="mt-8" /></section>
+    <GlyphPortal
+      word="Recycle Bin Media"
+      fontFamily={scratchX.style.fontFamily}
+      fontWeight={400}
+      focusChar="R"
+      scrollLength={1.6}
+      enterLabel="Let’s start a conversation"
+      style={{ "--gp-paper": "#000", "--gp-ink": "#fac903", "--gp-field": "#fac903", "--gp-foreground": "#000" }}
+      background={<div className="absolute inset-0 bg-brand" />}
+      front={<div className="px-[8%] pt-12 text-center md:pt-16"><h1 className="text-[15px] tracking-[.25em] text-brand">LET&apos;S MAKE SOMETHING WORTH A SECOND LOOK.</h1></div>}
+    >
+      <div className="mx-auto max-w-3xl text-center">
+        <p className="text-[20px] tracking-[.25em]">LET’S TALK</p>
+        <h2 className="mt-6 text-[clamp(40px,6vw,88px)] leading-[1.05] font-bold tracking-[-.055em]">Your next big move<br />starts with hello.</h2>
+        <p className="mx-auto mt-6 max-w-lg text-sm leading-7 md:text-lg">A new idea. A fresh brief. Your next big move.<br />We&apos;d love to hear about it.</p>
+        <a href={`mailto:${contactEmail}?subject=${encodeURIComponent(subject)}`} className="mt-8 inline-flex min-h-12 items-center gap-5 border-b border-black pb-2 text-sm font-semibold">Tell us about your project <Arrow /></a>
+        <div className="mt-6"><BrochureDownload className="star-button-on-yellow" /></div>
+      </div>
+    </GlyphPortal>
 
 
      <section aria-labelledby="founder-message" className="mx-auto grid max-w-[1280px] gap-10 px-[5%] pt-14 pb-16 md:grid-cols-[.8fr_1.2fr] md:items-center md:gap-16 md:pt-20 md:pb-20">
