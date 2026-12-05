@@ -88,7 +88,7 @@
   -webkit-text-stroke-width: var(--text-stroke-width);
   transition: font-weight .4s, -webkit-text-stroke-color .4s, -webkit-text-stroke-width .4s, padding .4s;
 }
-.scratch-softened .kinetic-letter { -webkit-text-stroke-color: currentColor; }
+.scratch-softened .kinetic-letter { --text-stroke-width: .006em; -webkit-text-stroke-color: currentColor; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .kinetic-letter:hover { padding-inline: var(--hover-padding); font-weight: 900; -webkit-text-stroke-color: currentColor; -webkit-text-stroke-width: calc(var(--text-stroke-width) * 2); }
   .kinetic-letter:has(+ .kinetic-letter:hover), .kinetic-letter:hover + .kinetic-letter { padding-inline: var(--hover-padding); font-weight: 600; }
